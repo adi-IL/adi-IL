@@ -94,8 +94,8 @@
     <rect class="fade" style="animation-delay:1.06s" x="240" y="364" width="22" height="22" rx="3" fill="#CAFF4A" stroke="#3f6212"/>
   </g>
   <text x="276" y="381" fill="#52525b" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" text-anchor="start">1/1</text>
-  <text x="28" y="421" fill="#09090b" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" text-anchor="start">nightly-labs/openbot</text>
-  <g data-label="nightly-labs/openbot" data-tested="0" data-total="1">
+  <text x="28" y="421" fill="#09090b" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" text-anchor="start">openbot-hub/openbot</text>
+  <g data-label="openbot-hub/openbot" data-tested="0" data-total="1">
     <rect class="fade" style="animation-delay:1.08s" x="240.5" y="404.5" width="21" height="21" rx="3" fill="none" stroke="#a1a1aa"/>
   </g>
   <text x="276" y="421" fill="#52525b" font-family="&#x27;JetBrains Mono&#x27;, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" font-weight="400" text-anchor="start">0/1</text>

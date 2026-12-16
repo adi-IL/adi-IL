@@ -645,8 +645,8 @@
       "proof": null
     },
     {
-      "url": "https://github.com/nightly-labs/openbot/pull/3029",
-      "repo": "nightly-labs/openbot",
+      "url": "https://github.com/openbot-hub/openbot/pull/3029",
+      "repo": "openbot-hub/openbot",
       "number": 3029,
       "title": "Allow mixed-case usernames in server setup and update scripts",
       "tier": "B",

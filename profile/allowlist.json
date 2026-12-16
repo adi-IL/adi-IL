@@ -278,7 +278,7 @@
       "fix": "Check ownership inside Shm.MarkDestroyed under the segment lock and return EPERM for unauthorized callers, with a syscall test for both paths."
     },
     {
-      "url": "https://github.com/nightly-labs/openbot/pull/3029",
+      "url": "https://github.com/openbot-hub/openbot/pull/3029",
       "tier": "B",
       "issue": "OpenBot's server setup, update and provisioning scripts rejected valid mixed-case Linux usernames, such as the ones Google Compute Engine creates, so installs stopped with \"The service user is not valid.\"",
       "fix": "Allow uppercase letters in the service-user pattern while still rejecting root, empty names and other special characters."

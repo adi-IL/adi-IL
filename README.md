@@ -27,7 +27,7 @@ TypeScript · DataHub · MCP · Gemini
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/charts/projects-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/charts/projects-light.svg">
-  <img src="assets/charts/projects-dark.svg" alt="Merged PRs by project: can1357/oh-my-pi 16, TensorFlow 13, gVisor 8, herdr E2B sandbox 5, Grafana 4, Dataflow guides 1, huggingface/peft 1, Mug 1, nightly-labs/openbot 1, pvlib 1" width="100%">
+  <img src="assets/charts/projects-dark.svg" alt="Merged PRs by project: can1357/oh-my-pi 16, TensorFlow 13, gVisor 8, herdr E2B sandbox 5, Grafana 4, Dataflow guides 1, huggingface/peft 1, Mug 1, openbot-hub/openbot 1, pvlib 1" width="100%">
 </picture>
 </a>
 
@@ -229,7 +229,7 @@ TypeScript · DataHub · MCP · Gemini
 
 #### More merged fixes · 9
 
-**nightly-labs/openbot [#3029](https://github.com/nightly-labs/openbot/pull/3029)** · Oct 2026 · merged by @NorbertBodziony · `+6 −3`<br>
+**openbot-hub/openbot [#3029](https://github.com/openbot-hub/openbot/pull/3029)** · Oct 2026 · merged by @NorbertBodziony · `+6 −3`<br>
 **Issue** OpenBot's server setup, update and provisioning scripts rejected valid mixed-case Linux usernames, such as the ones Google Compute Engine creates, so installs stopped with "The service user is not valid."<br>
 **Fix** Allow uppercase letters in the service-user pattern while still rejecting root, empty names and other special characters.
 
@@ -284,7 +284,7 @@ TypeScript · DataHub · MCP · Gemini
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/charts/lines-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/charts/lines-light.svg">
-  <img src="assets/charts/lines-dark.svg" alt="Lines changed by project: can1357/oh-my-pi +1399 -190, TensorFlow +960 -221, herdr E2B sandbox +424 -46, gVisor +440 -24, Grafana +309 -14, Dataflow guides +233 -22, Mug +94 -4, pvlib +22 -8, huggingface/peft +22 -3, nightly-labs/openbot +6 -3" width="100%">
+  <img src="assets/charts/lines-dark.svg" alt="Lines changed by project: can1357/oh-my-pi +1399 -190, TensorFlow +960 -221, herdr E2B sandbox +424 -46, gVisor +440 -24, Grafana +309 -14, Dataflow guides +233 -22, Mug +94 -4, pvlib +22 -8, huggingface/peft +22 -3, openbot-hub/openbot +6 -3" width="100%">
 </picture>
 </a>
 
